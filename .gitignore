@@ -1,0 +1,22 @@
+# ── Environment ──
+.env
+
+# ── Node / Frontend ──
+node_modules/
+frontend/dist/
+
+# ── Python ──
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── IDE ──
+.vscode/
+.idea/

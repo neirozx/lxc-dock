@@ -1,0 +1,33 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#060a10;color:#e2e8f0;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:14px}
+input,button{font-family:inherit}
+::-webkit-scrollbar{width:4px;height:4px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#1e2a3d;border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:#2a3850}
+
+/* Window animations */
+.window{animation:winOpen .2s cubic-bezier(.22,1,.36,1)}
+@keyframes winOpen{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+
+/* Start menu */
+.start-menu{animation:menuIn .15s ease}
+@keyframes menuIn{from{opacity:0;transform:scale(.95) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+
+/* Xterm overrides */
+.xterm{height:100%}
+.xterm-viewport{overflow-y:auto!important}
+
+/* Spinner */
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+/* Loading progress bar */
+@keyframes loadProgress {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(200%); }
+}
+
+/* Desktop icon hover */
+.desktop-icon{transition:all .12s}
+.desktop-icon:hover{background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)}
