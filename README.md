@@ -1,12 +1,17 @@
 # 🐳 LXC Dock
 
-A web-based desktop interface for managing **LXC/LXD containers**. Features a Windows 11–inspired desktop with floating windows, taskbar, and start menu.
+A web-based desktop interface for managing **LXC/LXD containers**. Features a Windows 11–inspired desktop with floating windows, taskbar, and start menu — all in your browser.
 
-![Screenshot](https://img.shields.io/badge/status-active-brightgreen)
-![React](https://img.shields.io/badge/React-18-61dafb)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688)
+![Desktop Overview](.github/assets/screenshot-desktop.png)
+*Desktop with app grid, taskbar, and start menu*
+
+![Container Manager in Action](.github/assets/screenshot-containers.png)
+*Multiple windows: Container Manager, System Monitor, and Snapshots Manager*
 
 ## ✨ Features
+
+![React](https://img.shields.io/badge/React-18-61dafb)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688)
 
 | Module | Description |
 |--------|-------------|
